@@ -7,16 +7,19 @@
 
 ## 目录结构
 
+本仓库根目录即 `product-growup/.codebuddy/agents/`。
+
 ```
 .
-├── .codebuddy/agents/       # 项目级 CodeBuddy 子代理定义
-│   ├── evolver.md            # 总调度：路由 + 等待 + 汇总 + 回报
-│   ├── skill-optimizer.md    # Skill 优化专家（自包含 skill-evolver 流程）
-│   └── product-optimizer.md  # 产品/应用优化专家（自包含 app-evolver 流程）
-└── pending-list/             # 待定项管理页（index / style / app）
-    ├── index.html
-    ├── style.css
-    └── app.js
+├── README.md
+├── evolver.md                # 总调度：路由 + 等待 + 汇总 + 回报
+└── evolver/                  # 子代理与优化实践对象
+    ├── skill-optimizer.md    # Skill 优化专家（自包含 skill-evolver 流程）
+    ├── product-optimizer.md  # 产品/应用优化专家（自包含 app-evolver 流程）
+    └── pending-list/         # 待定项管理页（index / style / app）
+        ├── index.html
+        ├── style.css
+        └── app.js
 ```
 
 ## evolver 三子 agent 体系
@@ -39,7 +42,7 @@
 
 ## pending-list 待定项管理页
 
-打开方式：双击 `pending-list/index.html`，无需服务器、无外部依赖。
+打开方式：双击 `evolver/pending-list/index.html`，无需服务器、无外部依赖。
 
 功能：
 - 新增待定项（回车或点"添加"，带空值校验）
